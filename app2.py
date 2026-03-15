@@ -1,6 +1,6 @@
 import numpy as np
 
-x = [1, 2, 3]
+x = [1, 2, 3, 4]
 
 # initial states
 h0 = 0.0
